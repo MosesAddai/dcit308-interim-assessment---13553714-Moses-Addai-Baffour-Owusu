@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SubwayPaymentSystem")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+2b9d866c232e2517308f2aab750b53bed64880c9")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+817ad413887de1aa6a72f85872c6f673181659a1")]
 [assembly: System.Reflection.AssemblyProductAttribute("SubwayPaymentSystem")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SubwayPaymentSystem")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

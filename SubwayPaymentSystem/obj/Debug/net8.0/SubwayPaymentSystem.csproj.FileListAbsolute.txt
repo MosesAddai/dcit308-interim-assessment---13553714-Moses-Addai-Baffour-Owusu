@@ -1,0 +1,15 @@
+/workspaces/dcit308-interim-assessment---13553714-Moses-Addai-Baffour-Owusu/SubwayPaymentSystem/bin/Debug/net8.0/SubwayPaymentSystem
+/workspaces/dcit308-interim-assessment---13553714-Moses-Addai-Baffour-Owusu/SubwayPaymentSystem/bin/Debug/net8.0/SubwayPaymentSystem.deps.json
+/workspaces/dcit308-interim-assessment---13553714-Moses-Addai-Baffour-Owusu/SubwayPaymentSystem/bin/Debug/net8.0/SubwayPaymentSystem.runtimeconfig.json
+/workspaces/dcit308-interim-assessment---13553714-Moses-Addai-Baffour-Owusu/SubwayPaymentSystem/bin/Debug/net8.0/SubwayPaymentSystem.dll
+/workspaces/dcit308-interim-assessment---13553714-Moses-Addai-Baffour-Owusu/SubwayPaymentSystem/bin/Debug/net8.0/SubwayPaymentSystem.pdb
+/workspaces/dcit308-interim-assessment---13553714-Moses-Addai-Baffour-Owusu/SubwayPaymentSystem/obj/Debug/net8.0/SubwayPaymentSystem.GeneratedMSBuildEditorConfig.editorconfig
+/workspaces/dcit308-interim-assessment---13553714-Moses-Addai-Baffour-Owusu/SubwayPaymentSystem/obj/Debug/net8.0/SubwayPaymentSystem.AssemblyInfoInputs.cache
+/workspaces/dcit308-interim-assessment---13553714-Moses-Addai-Baffour-Owusu/SubwayPaymentSystem/obj/Debug/net8.0/SubwayPaymentSystem.AssemblyInfo.cs
+/workspaces/dcit308-interim-assessment---13553714-Moses-Addai-Baffour-Owusu/SubwayPaymentSystem/obj/Debug/net8.0/SubwayPaymentSystem.csproj.CoreCompileInputs.cache
+/workspaces/dcit308-interim-assessment---13553714-Moses-Addai-Baffour-Owusu/SubwayPaymentSystem/obj/Debug/net8.0/SubwayPaymentSystem.sourcelink.json
+/workspaces/dcit308-interim-assessment---13553714-Moses-Addai-Baffour-Owusu/SubwayPaymentSystem/obj/Debug/net8.0/SubwayPaymentSystem.dll
+/workspaces/dcit308-interim-assessment---13553714-Moses-Addai-Baffour-Owusu/SubwayPaymentSystem/obj/Debug/net8.0/refint/SubwayPaymentSystem.dll
+/workspaces/dcit308-interim-assessment---13553714-Moses-Addai-Baffour-Owusu/SubwayPaymentSystem/obj/Debug/net8.0/SubwayPaymentSystem.pdb
+/workspaces/dcit308-interim-assessment---13553714-Moses-Addai-Baffour-Owusu/SubwayPaymentSystem/obj/Debug/net8.0/SubwayPaymentSystem.genruntimeconfig.cache
+/workspaces/dcit308-interim-assessment---13553714-Moses-Addai-Baffour-Owusu/SubwayPaymentSystem/obj/Debug/net8.0/ref/SubwayPaymentSystem.dll
